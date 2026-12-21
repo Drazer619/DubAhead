@@ -1,0 +1,90 @@
+{
+  "models/multi/config.json": {
+    "url": "https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/config.json",
+    "sha256": "56a6d8110d311f19c8f0471e562832c7527f146b567275bfca59fcf7c184da9a"
+  },
+  "models/multi/vocabulary.txt": {
+    "url": "https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/vocabulary.txt",
+    "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+  },
+  "models/multi/tokenizer.json": {
+    "url": "https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/tokenizer.json",
+    "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+  },
+  "models/multi/model.bin": {
+    "url": "https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/model.bin",
+    "sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9"
+  },
+  "models/hi.zip": {
+    "url": "https://argos-net.com/v1/translate-en_hi-1_1.argosmodel",
+    "sha256": "60470a003a9c7339db8c060ed8eafc7cf999ba90dfa5dceebd8d0a4f75f1d3f0"
+  },
+  "models/voice-id.onnx": {
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_campplus_sv_en_voxceleb_16k.onnx",
+    "sha256": "98daf9bcf1c8abf3db374fec4c27a5eda7c58705bb3f180d057b085a72a88bb5"
+  },
+  "models/hi_IN-pratham-medium.onnx": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/hi/hi_IN/pratham/medium/hi_IN-pratham-medium.onnx",
+    "sha256": "169964b0871667f6793416d4b35e97357a68ba1ad01df8580c28048989ee7693"
+  },
+  "models/hi_IN-pratham-medium.onnx.json": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/hi/hi_IN/pratham/medium/hi_IN-pratham-medium.onnx.json",
+    "sha256": "b68edd2cd7950dd436314013b7cd12e9699e5a3f6fe5af5af94294cf6aa7b9fd"
+  },
+  "models/hi_IN-pratham-medium.card": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/hi/hi_IN/pratham/medium/MODEL_CARD",
+    "sha256": "89cf491ea99e69b27c94599cecea3f0fc6aeacb30f4ccdb12897f659868df29e"
+  },
+  "models/hi_IN-priyamvada-medium.onnx": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/hi/hi_IN/priyamvada/medium/hi_IN-priyamvada-medium.onnx",
+    "sha256": "aa63bcf2cd493b55a450f280e23cf77f03afc9af7015e6e5acd43b652f166c88"
+  },
+  "models/hi_IN-priyamvada-medium.onnx.json": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/hi/hi_IN/priyamvada/medium/hi_IN-priyamvada-medium.onnx.json",
+    "sha256": "5efc0ccf7529f3528996d46e0fac1f969f681d44a8e55bfa6236ff8841b5d52d"
+  },
+  "models/hi_IN-priyamvada-medium.card": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/hi/hi_IN/priyamvada/medium/MODEL_CARD",
+    "sha256": "8ce0324466010a59127fe8cab16416befcca136abf4b57ebd8ad5a2033c2021e"
+  },
+  "models/en_US-ryan-medium.onnx": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/en/en_US/ryan/medium/en_US-ryan-medium.onnx",
+    "sha256": "33b53106e049f68a51f014e4fa10bf5a04e0f7d6668692dc05228cc4554c1d71"
+  },
+  "models/en_US-ryan-medium.onnx.json": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/en/en_US/ryan/medium/en_US-ryan-medium.onnx.json",
+    "sha256": "d29061675e660113d51f81650e922134d94cab750271f9ce2bcb05121f925a60"
+  },
+  "models/en_US-ryan-medium.card": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/en/en_US/ryan/medium/MODEL_CARD",
+    "sha256": "3dcd92adffd6e36fcace3f0bdd1052bdf9d2489f82e45e7fb30f479c34d33608"
+  },
+  "models/en_US-lessac-medium.onnx": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/en/en_US/lessac/medium/en_US-lessac-medium.onnx",
+    "sha256": "5efe09e69902187827af646e1a6e9d269dee769f9877d17b16b1b46eeaaf019f"
+  },
+  "models/en_US-lessac-medium.onnx.json": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/en/en_US/lessac/medium/en_US-lessac-medium.onnx.json",
+    "sha256": "efe19c417bed055f2d69908248c6ba650fa135bc868b0e6abb3da181dab690a0"
+  },
+  "models/en_US-lessac-medium.card": {
+    "url": "https://huggingface.co/rhasspy/piper-voices/resolve/496a42ec36e99a5b544de784a102fbbb35b9967d/en/en_US/lessac/medium/MODEL_CARD",
+    "sha256": "ce49eb457742208166d399a40cdec2c7fa9db77960930031564ab56f12882645"
+  },
+  "models/converter/openvoice.json": {
+    "url": "https://huggingface.co/Miyauel/openvoice-v2-onnx/resolve/c09fab220395c805cd5f4c785e2716a0d7243995/openvoice.json",
+    "sha256": "dd02f9e89cf8cab9b4eb9a3239ac915feb703ee8afcb203f12dbc97b7f084656"
+  },
+  "models/converter/tone_encoder.onnx": {
+    "url": "https://huggingface.co/Miyauel/openvoice-v2-onnx/resolve/c09fab220395c805cd5f4c785e2716a0d7243995/tone_encoder.onnx",
+    "sha256": "48792fdb95ee11599bdf4d3651373a049f2663ee53596027527ffcc6ba3e030f"
+  },
+  "models/converter/tone_converter.onnx": {
+    "url": "https://huggingface.co/Miyauel/openvoice-v2-onnx/resolve/c09fab220395c805cd5f4c785e2716a0d7243995/tone_converter.onnx",
+    "sha256": "8d03607f8657844f42fed754a2b1488313acf3a33af071ce2413c53f79bf5f6f"
+  },
+  "sample.mp4": {
+    "url": "https://images-assets.nasa.gov/video/NHQ_2019_0514_WeAreGoing/NHQ_2019_0514_WeAreGoing~small.mp4",
+    "sha256": "4c7ebf26dec6edfecf20784f87974c3a10f3ff65c0be6dc909f6d035ccf66d59"
+  }
+}

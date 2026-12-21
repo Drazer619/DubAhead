@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DubAhead · Hindi &amp; English</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101315;color:#f0f2ee;font:15px/1.48 "Segoe UI",system-ui,sans-serif;--mint:#98efc9;--sub:#acb6b9;--edge:#303739;color-scheme:dark}main,header{max-width:1150px;margin:auto;padding:0 28px}
+header,.row,.settings,.tools,.metric{display:flex;align-items:center;justify-content:space-between;gap:14px}header{height:78px}header>div{display:flex;align-items:center;gap:10px;font-size:23px;letter-spacing:-.8px;font-weight:650}
+header svg{color:var(--mint)}small,.sub,footer{color:var(--sub)}small{font-size:13px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mint);margin:0 7px 2px 0}
+main{padding-bottom:24px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:22px}
+.stage{aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:15px;background:radial-gradient(ellipse at 47% 85%,#1d443d 0,transparent 66%),#101b1d;border:1px solid #2c3938}
+#movie,#intro{width:100%;height:100%;position:absolute;inset:0}#movie{display:block;object-fit:contain}#intro{display:grid;place-content:center;text-align:center;padding:18px;background:linear-gradient(165deg,#101b1d42,#17262744)}
+#bars{height:64px;display:flex;justify-content:center;align-items:center;gap:4px;margin-bottom:12px}#bars i{width:4px;border-radius:8px;background:var(--mint)}h1,h2,p{margin:0}h1{font-weight:550;line-height:1.2;font-size:clamp(23px,3vw,34px);letter-spacing:-1px}
+#hint{margin:10px auto 0;max-width:390px;color:#c0d3cf;text-wrap:balance}
+aside{display:flex;flex-direction:column;gap:15px;border:1px solid var(--edge);background:#191e21;border-radius:15px;padding:20px}
+h2{font-size:17px;letter-spacing:-.3px;font-weight:600}.pair{color:var(--mint);margin-top:3px}.field{display:grid;gap:6px}.field>span,.settings label,.metric>span{font-size:13px;color:var(--sub)}
+button,select,.file{font:inherit;color:inherit;border-radius:9px;padding:10px 14px;background:#262d30;border:1px solid #3b4447;cursor:pointer;transition:background .12s}
+button:hover,.file:hover,select:hover{background:#343e41}button:disabled,select:disabled{cursor:default;opacity:.55}
+.primary{background:var(--mint);color:#0b3026;font-weight:650;border-color:transparent}.primary:hover{background:#baf9df}a{color:var(--mint);text-decoration:underline;text-underline-offset:3px}#stop{color:#ffd4ca;background:#4d2923}
+select{width:100%;padding:8px 10px}.tools>*{flex:1;text-align:center;font-size:14px;padding:9px 5px}.tools{gap:9px}
+.row{flex-wrap:wrap}.telemetry{margin-top:14px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:15px}.metric{display:grid;gap:3px}
+.metric b{font-size:18px;font-weight:550;font-variant-numeric:tabular-nums}
+.settings{padding:17px 0;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);margin:19px 0;flex-wrap:wrap}
+.settings label{display:flex;gap:8px;align-items:center;flex:1;white-space:nowrap}input[type=range]{width:100%;min-width:60px;max-width:190px;accent-color:var(--mint);cursor:pointer}
+#phase{font-size:14px;font-weight:500;color:var(--mint)}#notes{margin-top:9px;color:var(--sub);font-size:14px}#notes>div{display:flex;gap:13px;padding:10px 0;border-top:1px solid #293033}#notes span{color:var(--mint);min-width:53px;font-size:13px;font-variant-numeric:tabular-nums}#notes b{color:#f0f2ee;display:block;font-size:16px;font-weight:500}footer{padding-top:22px;font-size:12px}
+[hidden]{display:none!important}#msg{color:#ffd4ca}#source{position:absolute;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none}
+.file:focus-within,:focus-visible{outline:2px solid var(--mint);outline-offset:3px}.file{position:relative}.file input{display:block;position:absolute;opacity:0;inset:0;width:100%;cursor:pointer}
+@media(max-width:860px){.layout{grid-template-columns:1fr;gap:18px}aside{display:grid;grid-template-columns:1fr 1fr}aside>*:not(.field){grid-column:1/-1}.settings{margin-top:10px}main,header{padding-left:16px;padding-right:16px}}
+@media(max-width:540px){header{height:62px}#bars{height:39px;transform:scale(.65);margin-bottom:5px}#hint{font-size:13px;margin-top:5px}aside{grid-template-columns:1fr;padding:15px;gap:12px}.metric b{font-size:15px}.metric>span{font-size:12px}.stage{min-height:200px}#intro{padding:6px}.settings{display:grid;grid-template-columns:1fr}header small{font-size:12px}}
+aside{gap:12px;padding:17px}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{font-size:18px;font-weight:600;padding:0;margin-bottom:9px}
+.languages{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.languages label{position:relative;cursor:pointer}
+.languages input{position:absolute;opacity:0;top:0;left:0}
+.languages span{display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid #475053;border-radius:9px;background:#262d30;color:#eff3f1;min-height:45px;font-size:16px;font-weight:600}
+.languages span:before{content:"";width:13px;height:13px;border-radius:50%;border:1px solid #99a7ab}
+.languages label:hover span{background:#374046}
+.languages input:checked+span{background:#98efc9;color:#0d3025;border-color:#98efc9}
+.languages input:checked+span:before{border:1px solid #0d3025;background:#0d3025;box-shadow:inset 0 0 0 3px #98efc9}
+.languages input:focus-visible+span{outline:2px solid var(--mint);outline-offset:3px}
+#detected{display:block;margin-top:8px;color:var(--sub);font-size:13px}
+#switching{font-size:13px;color:var(--mint);margin-top:6px}
+#notes b:lang(hi){font-size:18px;line-height:1.6}
+#notes .detail{font-size:13px;line-height:1.65;color:#b0bdbc}
+.layout{align-items:start}
+@media(max-width:860px){aside{grid-row:1}.layout{display:flex;flex-direction:column;align-items:stretch}aside{order:-1}aside>fieldset{display:grid;grid-template-columns:1fr;gap:0}}
+@media(max-width:540px){.field select{font-size:14px}aside{grid-template-columns:1fr 1fr}.field{min-width:0}aside>*:not(.field){grid-column:1/-1}}
+.syncLine{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:14px 0 18px}
+.syncLine label{display:flex;align-items:center;flex:1;gap:12px;min-width:220px;font-size:14px}
+.syncLine input{min-width:65px;flex:1;max-width:none}
+.syncLine output{font-variant-numeric:tabular-nums;color:var(--mint);white-space:nowrap;font-size:13px}
+.syncLine button{font-size:13px;padding:6px 12px}
+#watchHere{color:var(--mint);font-size:13px;margin-top:10px}
+#audioSignal{font-size:12px;color:var(--mint);font-weight:400;margin-left:10px}
+.settings{margin-bottom:0}
+#stage:fullscreen{width:100vw;height:100vh;aspect-ratio:auto;background:#000;border:0;border-radius:0}
+@media(max-width:860px){aside{gap:9px}.settings{margin-top:15px}}
+@media(max-width:540px){.syncLine{gap:7px}.syncLine label{min-width:100%}.syncLine button{margin-left:auto}}
+</style></head>
+<body><header><div><svg viewBox="0 0 36 36" width="33" height="33" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M4 15v6m7-14v22m7-18v14m7-20v26m7-17v8"/></svg>DubAhead</div><small><i class="dot"></i>Local processing</small></header>
+<main>
+<div class="layout">
+<section>
+<div class="stage" id="stage">
+ <video id="movie" playsinline></video>
+ <div id="intro"><div id="bars"></div><h1 id="headline">Hear the Hindi dub</h1><p id="hint">Share a playing YouTube tab with audio, or try the NASA sample.</p></div>
+</div>
+<div id="watchHere" hidden>Watch here for synchronized audio. Keep the source playing in its own tab.</div>
+<div class="telemetry">
+ <div class="metric"><span>Playback delay</span><b id="lag">—</b></div>
+ <div class="metric"><span>Last chunk</span><b id="speed">—</b></div>
+ <div class="metric"><span>Dub ready ahead</span><b id="lead">—</b></div>
+</div>
+</section>
+<aside>
+ <fieldset>
+  <legend>Dub language</legend>
+  <div class="languages">
+   <label><input type="radio" name="target" value="hi" id="hi" checked><span>Hindi</span></label>
+   <label><input type="radio" name="target" value="en" id="en"><span>English</span></label>
+  </div>
+  <div id="detected">Source language · Auto-detect</div>
+  <div id="switching" role="status" hidden></div>
+ </fieldset>
+ <label class="field"><span>Voice mode</span><select id="voice"><option value="auto">Two standard voices</option><option value="match">Match original voices · beta</option><option value="0">One voice · A</option><option value="1">One voice · B</option></select></label>
+ <label class="field"><span>Starting buffer</span><select id="delay"><option value="9">9 seconds · fast</option><option value="15" selected>15 seconds · balanced</option><option value="30">30 seconds · voice match</option><option value="60">60 seconds · extra buffer</option></select></label>
+ <small id="voiceHelp" hidden>Use only with the speakers’ permission. AI estimates two voices from the audio on this computer. Short lines may use standard voices.</small>
+ <button id="share" class="primary">Share YouTube tab</button>
+ <div class="tools" id="alternatives"><button id="demo">NASA sample</button><label class="file">Local video<input id="file" type="file" accept="video/*" aria-label="Open local video"></label></div>
+ <button id="stop" hidden>Stop session</button>
+ <small id="guide">Share a playing tab with audio, then watch in DubAhead. The original tab plays ahead. <a href="https://www.youtube.com/watch?v=vl6jn-DdafM" target="_blank" rel="noreferrer">Open NASA on YouTube</a></small>
+ <p id="msg" hidden role="alert"></p>
+</aside>
+</div>
+<div class="settings"><button id="pause" disabled>Pause</button><label>Original sound <input type="range" id="original" min="0" max="100" value="0"><output id="oval">0%</output></label>
+<label>Dub volume <input type="range" id="speech" min="0" max="100" value="95"><output id="sval">95%</output></label>
+<button id="fs">Full screen</button></div>
+<div class="syncLine"><label>Voice timing <input type="range" id="offset" min="-1500" max="1500" step="50" value="0"><output id="shift">No offset</output></label><button id="resetSync">Reset timing</button></div>
+<div class="row"><h2>Dialogue<span id="audioSignal" hidden><i class="dot"></i>Dub playing</span></h2><div id="phase" role="status">Ready</div></div>
+<div id="notes">Translated dialogue will appear here as the video plays.</div>
+<footer>Source detection and speaker matching can be inaccurate with short phrases, music or overlapping speech. Original sound includes the source dialogue. The live buffer stays on this computer. Only share a video tab you have permission to process. Sample courtesy of NASA, <em>We Are Going</em> (2019).</footer>
+<video id="source" playsinline muted aria-hidden="true"></video>
+</main><script src="/timeline.js"></script><script src="/player.js"></script></body></html>
